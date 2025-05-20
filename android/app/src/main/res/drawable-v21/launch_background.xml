@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 背景颜色 -->
+    <item>
+        <color android:color="?android:colorBackground" />
+    </item>
+
+    <!-- 渐变背景 -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:startColor="#5E72E4"
+                android:endColor="#11CDEF"
+                android:angle="135"/>
+            <corners android:radius="0dp"/>
+        </shape>
+    </item>
+
+    <!-- 半透明白色圆形 -->
+    <item android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="#33FFFFFF" />
+            <size android:width="200dp" android:height="200dp" />
+        </shape>
+    </item>
+
+    <!-- 应用图标 - 如果有图标，取消注释并添加图标 -->
+    <!-- <item
+        android:width="120dp"
+        android:height="120dp"
+        android:gravity="center">
+        <bitmap
+            android:gravity="fill"
+            android:src="@mipmap/ic_launcher" />
+    </item> -->
+
+    <!-- 应用名称 - 如果需要显示应用名称，可以使用TextView -->
+</layer-list>

@@ -1,0 +1,47 @@
+name: faith_compass
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.2
+  sqflite_common_ffi: ^2.3.2
+  path: ^1.8.3
+  intl: ^0.19.0
+  google_fonts: ^6.1.0
+  flutter_staggered_grid_view: ^0.7.0
+  flutter_local_notifications: ^18.0.1
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.3
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  web:
+    generate: true
+    image_path: "assets/image_fx.jpg"
+    background_color: "#hexcode"
+    theme_color: "#hexcode"
+  windows:
+    generate: true
+    image_path: "assets/image_fx.jpg"
+    icon_size: 48 
+  image_path: "assets/image_fx.jpg"
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/
