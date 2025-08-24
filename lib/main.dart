@@ -77,7 +77,7 @@ class MyApp extends StatelessWidget {
           ),
         ),
         // 卡片主题 - 更精致的阴影和圆角
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           elevation: 3,
           shadowColor: Colors.black.withAlpha(26),
           shape: RoundedRectangleBorder(
